@@ -1,0 +1,7 @@
+{
+  "name": "configkit",
+  "version": "1.0.0",
+  "description": "Configuration management library",
+  "main": "src/index.js",
+  "license": "BSD-3-Clause"
+}
